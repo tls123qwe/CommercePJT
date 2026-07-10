@@ -1,5 +1,6 @@
 package com.example.commercepjt.order.entity;
 
+import com.example.commercepjt.customer.BaseEntity;
 import jakarta.persistence.*;
 import lombok.AccessLevel;
 import lombok.Getter;

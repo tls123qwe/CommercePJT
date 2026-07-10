@@ -1,4 +1,4 @@
-package com.example.commercepjt.product.entity;
+package com.example.commercepjt.customer;
 
 import jakarta.persistence.EntityListeners;
 import jakarta.persistence.MappedSuperclass;
